@@ -1,0 +1,37 @@
+{
+  "id": "diegetic-handout-studio",
+  "title": "Diegetic Handout Studio",
+  "description": "Create and edit 31 diegetic tabletop handouts directly inside Foundry VTT v14 Journal Entries with automatic theme CSS registration.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Tabletop Artifacts"
+    }
+  ],
+  "url": "https://github.com/Tabletop-Artifacts/Diegetic-Handout-Studio",
+  "manifest": "https://github.com/Tabletop-Artifacts/Diegetic-Handout-Studio/releases/latest/download/module.json",
+  "download": "https://github.com/Tabletop-Artifacts/Diegetic-Handout-Studio/releases/download/v1.0.0/diegetic-handout-studio.zip",
+  "relationships": {
+    "requires": [
+      {
+        "id": "tabletop-artifacts-lib",
+        "type": "module",
+        "manifest": "https://github.com/Tabletop-Artifacts/Tabletop-Artifacts-Library/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "dist/diegetic-handout-studio.mjs"
+  ],
+  "styles": [
+    "dist/styles/handout-themes.css"
+  ],
+  "flags": {}
+}
